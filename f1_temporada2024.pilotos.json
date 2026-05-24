@@ -1,0 +1,120 @@
+[{
+  "_id": "MER_1",
+  "nombre": "Piloto MER_1",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "MER"
+},
+{
+  "_id": "MER_2",
+  "nombre": "Piloto MER_2",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "MER"
+},
+{
+  "_id": "RBR_1",
+  "nombre": "Piloto RBR_1",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "RBR"
+},
+{
+  "_id": "RBR_2",
+  "nombre": "Piloto RBR_2",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "RBR"
+},
+{
+  "_id": "FER_1",
+  "nombre": "Piloto FER_1",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "FER"
+},
+{
+  "_id": "FER_2",
+  "nombre": "Piloto FER_2",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "FER"
+},
+{
+  "_id": "MCL_1",
+  "nombre": "Piloto MCL_1",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "MCL"
+},
+{
+  "_id": "MCL_2",
+  "nombre": "Piloto MCL_2",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "MCL"
+},
+{
+  "_id": "AST_1",
+  "nombre": "Piloto AST_1",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "AST"
+},
+{
+  "_id": "AST_2",
+  "nombre": "Piloto AST_2",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "AST"
+},
+{
+  "_id": "ALP_1",
+  "nombre": "Piloto ALP_1",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "ALP"
+},
+{
+  "_id": "ALP_2",
+  "nombre": "Piloto ALP_2",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "ALP"
+},
+{
+  "_id": "WIL_1",
+  "nombre": "Piloto WIL_1",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "WIL"
+},
+{
+  "_id": "WIL_2",
+  "nombre": "Piloto WIL_2",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "WIL"
+},
+{
+  "_id": "HAA_1",
+  "nombre": "Piloto HAA_1",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "HAA"
+},
+{
+  "_id": "HAA_2",
+  "nombre": "Piloto HAA_2",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "HAA"
+},
+{
+  "_id": "SAU_1",
+  "nombre": "Piloto SAU_1",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "SAU"
+},
+{
+  "_id": "SAU_2",
+  "nombre": "Piloto SAU_2",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "SAU"
+},
+{
+  "_id": "VCA_1",
+  "nombre": "Piloto VCA_1",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "VCA"
+},
+{
+  "_id": "VCA_2",
+  "nombre": "Piloto VCA_2",
+  "nacionalidad": "Desconocida",
+  "codigo_escuderia": "VCA"
+}]
